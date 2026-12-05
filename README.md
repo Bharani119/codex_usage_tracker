@@ -2,7 +2,9 @@
 
 A small Windows tray app for the quota windows on your Codex account. The tray badge shows the percentage used, and the flyout shows when each limit resets.
 
-![Codex Usage Tray showing usage and reset times](assets/Screenshot.png)
+<p align="center">
+  <img src="assets/Screenshot.png" alt="Codex Usage Tray showing usage and reset times">
+</p>
 
 ## Setup
 
