@@ -2,6 +2,8 @@
 
 A small Windows tray app for the quota windows on your Codex account. The tray badge shows the percentage used, and the flyout shows when each limit resets.
 
+![Codex Usage Tray showing usage and reset times](assets/Screenshot.png)
+
 ## Setup
 
 1. Install the [Codex CLI for Windows](https://learn.chatgpt.com/docs/codex/cli) and make sure you can run the native Windows CLI from PowerShell.
